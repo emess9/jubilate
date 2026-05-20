@@ -3,5 +3,5 @@
 </template>
 
 <script setup>
-// Sin lógica por ahora
+// Limpio y listo para el enrutador
 </script>
